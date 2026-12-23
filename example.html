@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Missed-Call Lead Capture example</title>
+  <link rel="stylesheet" href="missed-call-lead-capture.css">
+</head>
+<body>
+  <main>
+    <h1>Bright Home Cleaning</h1>
+    <p>Example quote-request widget for a cleaning company.</p>
+    <div id="lead-capture"></div>
+  </main>
+  <script src="missed-call-lead-capture.js"></script>
+  <script>
+    MissedCallLeadCapture.init({
+      container: "#lead-capture",
+      businessName: "Bright Home Cleaning",
+      whatsappNumber: "15551234567",
+      services: ["Regular cleaning", "Deep cleaning", "Move-out cleaning"]
+    });
+  </script>
+</body>
+</html>
